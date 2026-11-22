@@ -1,0 +1,1194 @@
+{
+  "v2": {
+    "get_connect_status": {
+      "kind": "read",
+      "parameters": {},
+      "line": 594
+    },
+    "PiperInit": {
+      "kind": "query",
+      "parameters": {},
+      "line": 765
+    },
+    "EnableFkCal": {
+      "kind": "local",
+      "parameters": {},
+      "line": 775
+    },
+    "DisableFkCal": {
+      "kind": "local",
+      "parameters": {},
+      "line": 786
+    },
+    "isCalFk": {
+      "kind": "read",
+      "parameters": {},
+      "line": 797
+    },
+    "EnableFilterAbnormalData": {
+      "kind": "local",
+      "parameters": {},
+      "line": 805
+    },
+    "DisableFilterAbnormalData": {
+      "kind": "local",
+      "parameters": {},
+      "line": 816
+    },
+    "isFilterAbnormalData": {
+      "kind": "read",
+      "parameters": {},
+      "line": 827
+    },
+    "GetCanName": {
+      "kind": "read",
+      "parameters": {},
+      "line": 898
+    },
+    "GetCurrentInterfaceVersion": {
+      "kind": "read",
+      "parameters": {},
+      "line": 907
+    },
+    "GetCurrentSDKVersion": {
+      "kind": "read",
+      "parameters": {},
+      "line": 915
+    },
+    "GetCurrentProtocolVersion": {
+      "kind": "read",
+      "parameters": {},
+      "line": 923
+    },
+    "GetCanFps": {
+      "kind": "read",
+      "parameters": {},
+      "line": 931
+    },
+    "GetArmStatus": {
+      "kind": "read",
+      "parameters": {},
+      "line": 941
+    },
+    "GetArmEndPoseMsgs": {
+      "kind": "read",
+      "parameters": {},
+      "line": 1010
+    },
+    "GetArmJointMsgs": {
+      "kind": "read",
+      "parameters": {},
+      "line": 1033
+    },
+    "GetFK": {
+      "kind": "read",
+      "parameters": {
+        "mode": {
+          "type": "string",
+          "enum": [
+            "feedback",
+            "control"
+          ],
+          "default": "feedback"
+        }
+      },
+      "line": 1056
+    },
+    "GetArmGripperMsgs": {
+      "kind": "read",
+      "parameters": {},
+      "line": 1085
+    },
+    "GetArmHighSpdInfoMsgs": {
+      "kind": "read",
+      "parameters": {},
+      "line": 1115
+    },
+    "GetMotorStates": {
+      "kind": "read",
+      "parameters": {},
+      "line": 1142
+    },
+    "GetArmLowSpdInfoMsgs": {
+      "kind": "read",
+      "parameters": {},
+      "line": 1162
+    },
+    "GetDriverStates": {
+      "kind": "read",
+      "parameters": {},
+      "line": 1200
+    },
+    "GetArmEnableStatus": {
+      "kind": "read",
+      "parameters": {},
+      "line": 1231
+    },
+    "GetCurrentMotorAngleLimitMaxVel": {
+      "kind": "read",
+      "parameters": {},
+      "line": 1248
+    },
+    "GetCurrentEndVelAndAccParam": {
+      "kind": "read",
+      "parameters": {},
+      "line": 1302
+    },
+    "GetCrashProtectionLevelFeedback": {
+      "kind": "read",
+      "parameters": {},
+      "line": 1346
+    },
+    "GetGripperTeachingPendantParamFeedback": {
+      "kind": "read",
+      "parameters": {},
+      "line": 1390
+    },
+    "GetCurrentMotorMaxAccLimit": {
+      "kind": "read",
+      "parameters": {},
+      "line": 1431
+    },
+    "GetArmJointCtrl": {
+      "kind": "read",
+      "parameters": {},
+      "line": 1454
+    },
+    "GetArmGripperCtrl": {
+      "kind": "read",
+      "parameters": {},
+      "line": 1477
+    },
+    "GetArmCtrlCode151": {
+      "kind": "read",
+      "parameters": {},
+      "line": 1504
+    },
+    "GetArmModeCtrl": {
+      "kind": "read",
+      "parameters": {},
+      "line": 1547
+    },
+    "GetAllMotorMaxAccLimit": {
+      "kind": "read",
+      "parameters": {},
+      "line": 1591
+    },
+    "GetAllMotorAngleLimitMaxSpd": {
+      "kind": "read",
+      "parameters": {},
+      "line": 1617
+    },
+    "GetPiperFirmwareVersion": {
+      "kind": "read",
+      "parameters": {},
+      "line": 1661
+    },
+    "GetRespInstruction": {
+      "kind": "read",
+      "parameters": {},
+      "line": 1687
+    },
+    "isOk": {
+      "kind": "read",
+      "parameters": {},
+      "line": 1710
+    },
+    "MotionCtrl_1": {
+      "kind": "command",
+      "parameters": {
+        "emergency_stop": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2
+          ],
+          "default": 0
+        },
+        "track_ctrl": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "default": 0
+        },
+        "grag_teach_ctrl": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "default": 0
+        }
+      },
+      "line": 2465
+    },
+    "EmergencyStop": {
+      "kind": "command",
+      "parameters": {
+        "emergency_stop": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2
+          ],
+          "default": 0
+        }
+      },
+      "line": 2538
+    },
+    "ResetPiper": {
+      "kind": "command",
+      "parameters": {},
+      "line": 2563
+    },
+    "MotionCtrl_2": {
+      "kind": "command",
+      "parameters": {
+        "ctrl_mode": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            3,
+            4,
+            7
+          ],
+          "default": 1
+        },
+        "move_mode": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "default": 1
+        },
+        "move_spd_rate_ctrl": {
+          "type": "integer",
+          "default": 50
+        },
+        "is_mit_mode": {
+          "type": "integer",
+          "enum": [
+            0,
+            173,
+            255
+          ],
+          "default": 0
+        },
+        "residence_time": {
+          "type": "integer",
+          "default": 0
+        },
+        "installation_pos": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "default": 0
+        }
+      },
+      "line": 2582
+    },
+    "ModeCtrl": {
+      "kind": "command",
+      "parameters": {
+        "ctrl_mode": {
+          "type": "integer",
+          "enum": [
+            0,
+            1
+          ],
+          "default": 1
+        },
+        "move_mode": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "default": 1
+        },
+        "move_spd_rate_ctrl": {
+          "type": "integer",
+          "default": 50
+        },
+        "is_mit_mode": {
+          "type": "integer",
+          "enum": [
+            0,
+            173,
+            255
+          ],
+          "default": 0
+        }
+      },
+      "line": 2663
+    },
+    "EndPoseCtrl": {
+      "kind": "command",
+      "parameters": {
+        "X": {
+          "type": "integer"
+        },
+        "Y": {
+          "type": "integer"
+        },
+        "Z": {
+          "type": "integer"
+        },
+        "RX": {
+          "type": "integer"
+        },
+        "RY": {
+          "type": "integer"
+        },
+        "RZ": {
+          "type": "integer"
+        }
+      },
+      "line": 2721
+    },
+    "JointCtrl": {
+      "kind": "command",
+      "parameters": {
+        "joint_1": {
+          "type": "integer"
+        },
+        "joint_2": {
+          "type": "integer"
+        },
+        "joint_3": {
+          "type": "integer"
+        },
+        "joint_4": {
+          "type": "integer"
+        },
+        "joint_5": {
+          "type": "integer"
+        },
+        "joint_6": {
+          "type": "integer"
+        }
+      },
+      "line": 2798
+    },
+    "MoveCAxisUpdateCtrl": {
+      "kind": "command",
+      "parameters": {
+        "instruction_num": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "default": 0
+        }
+      },
+      "line": 2948
+    },
+    "GripperCtrl": {
+      "kind": "command",
+      "parameters": {
+        "gripper_angle": {
+          "type": "integer",
+          "default": 0
+        },
+        "gripper_effort": {
+          "type": "integer",
+          "default": 0
+        },
+        "gripper_code": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "default": 0
+        },
+        "set_zero": {
+          "type": "integer",
+          "enum": [
+            0,
+            174
+          ],
+          "default": 0
+        }
+      },
+      "line": 2985
+    },
+    "MasterSlaveConfig": {
+      "kind": "command",
+      "parameters": {
+        "linkage_config": {
+          "type": "integer"
+        },
+        "feedback_offset": {
+          "type": "integer"
+        },
+        "ctrl_offset": {
+          "type": "integer"
+        },
+        "linkage_offset": {
+          "type": "integer"
+        }
+      },
+      "line": 3042
+    },
+    "DisableArm": {
+      "kind": "command",
+      "parameters": {
+        "motor_num": {
+          "type": "integer",
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            255
+          ],
+          "default": 7
+        },
+        "enable_flag": {
+          "type": "integer",
+          "enum": [
+            1,
+            2
+          ],
+          "default": 1
+        }
+      },
+      "line": 3101
+    },
+    "EnableArm": {
+      "kind": "command",
+      "parameters": {
+        "motor_num": {
+          "type": "integer",
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            255
+          ],
+          "default": 7
+        },
+        "enable_flag": {
+          "type": "integer",
+          "enum": [
+            1,
+            2
+          ],
+          "default": 2
+        }
+      },
+      "line": 3137
+    },
+    "EnablePiper": {
+      "kind": "command",
+      "parameters": {},
+      "line": 3173
+    },
+    "DisablePiper": {
+      "kind": "command",
+      "parameters": {},
+      "line": 3181
+    },
+    "SearchMotorMaxAngleSpdAccLimit": {
+      "kind": "query",
+      "parameters": {
+        "motor_num": {
+          "type": "integer",
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "default": 1
+        },
+        "search_content": {
+          "type": "integer",
+          "enum": [
+            1,
+            2
+          ],
+          "default": 1
+        }
+      },
+      "line": 3189
+    },
+    "SearchAllMotorMaxAngleSpd": {
+      "kind": "query",
+      "parameters": {},
+      "line": 3234
+    },
+    "SearchAllMotorMaxAccLimit": {
+      "kind": "query",
+      "parameters": {},
+      "line": 3252
+    },
+    "MotorAngleLimitMaxSpdSet": {
+      "kind": "command",
+      "parameters": {
+        "motor_num": {
+          "type": "integer",
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "default": 1
+        },
+        "max_angle_limit": {
+          "type": "integer",
+          "default": 32767
+        },
+        "min_angle_limit": {
+          "type": "integer",
+          "default": 32767
+        },
+        "max_joint_spd": {
+          "type": "integer",
+          "default": 32767
+        }
+      },
+      "line": 3270
+    },
+    "MotorMaxSpdSet": {
+      "kind": "command",
+      "parameters": {
+        "motor_num": {
+          "type": "integer",
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "max_joint_spd": {
+          "type": "integer"
+        }
+      },
+      "line": 3327
+    },
+    "JointConfig": {
+      "kind": "command",
+      "parameters": {
+        "joint_num": {
+          "type": "integer",
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "default": 7
+        },
+        "set_zero": {
+          "type": "integer",
+          "enum": [
+            0,
+            174
+          ],
+          "default": 0
+        },
+        "acc_param_is_effective": {
+          "type": "integer",
+          "enum": [
+            0,
+            174
+          ],
+          "default": 0
+        },
+        "max_joint_acc": {
+          "type": "integer",
+          "default": 500
+        },
+        "clear_err": {
+          "type": "integer",
+          "enum": [
+            0,
+            174
+          ],
+          "default": 0
+        }
+      },
+      "line": 3358
+    },
+    "JointMaxAccConfig": {
+      "kind": "command",
+      "parameters": {
+        "motor_num": {
+          "type": "integer",
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "default": 6
+        },
+        "max_joint_acc": {
+          "type": "integer",
+          "default": 500
+        }
+      },
+      "line": 3406
+    },
+    "SetInstructionResponse": {
+      "kind": "command",
+      "parameters": {
+        "instruction_index": {
+          "type": "integer",
+          "default": 0
+        },
+        "zero_config_success_flag": {
+          "type": "integer",
+          "enum": [
+            0,
+            1
+          ],
+          "default": 0
+        }
+      },
+      "line": 3437
+    },
+    "ArmParamEnquiryAndConfig": {
+      "kind": "command",
+      "parameters": {
+        "param_enquiry": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "default": 0
+        },
+        "param_setting": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2
+          ],
+          "default": 0
+        },
+        "data_feedback_0x48x": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2
+          ],
+          "default": 0
+        },
+        "end_load_param_setting_effective": {
+          "type": "integer",
+          "enum": [
+            0,
+            174
+          ],
+          "default": 0
+        },
+        "set_end_load": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "default": 3
+        }
+      },
+      "line": 3443
+    },
+    "EndSpdAndAccParamSet": {
+      "kind": "command",
+      "parameters": {
+        "end_max_linear_vel": {
+          "type": "integer"
+        },
+        "end_max_angular_vel": {
+          "type": "integer"
+        },
+        "end_max_linear_acc": {
+          "type": "integer"
+        },
+        "end_max_angular_acc": {
+          "type": "integer"
+        }
+      },
+      "line": 3526
+    },
+    "CrashProtectionConfig": {
+      "kind": "command",
+      "parameters": {
+        "joint_1_protection_level": {
+          "type": "integer"
+        },
+        "joint_2_protection_level": {
+          "type": "integer"
+        },
+        "joint_3_protection_level": {
+          "type": "integer"
+        },
+        "joint_4_protection_level": {
+          "type": "integer"
+        },
+        "joint_5_protection_level": {
+          "type": "integer"
+        },
+        "joint_6_protection_level": {
+          "type": "integer"
+        }
+      },
+      "line": 3569
+    },
+    "SearchPiperFirmwareVersion": {
+      "kind": "query",
+      "parameters": {},
+      "line": 3628
+    },
+    "JointMitCtrl": {
+      "kind": "command",
+      "parameters": {
+        "motor_num": {
+          "type": "integer"
+        },
+        "pos_ref": {
+          "type": "number"
+        },
+        "vel_ref": {
+          "type": "number"
+        },
+        "kp": {
+          "type": "number"
+        },
+        "kd": {
+          "type": "number"
+        },
+        "t_ref": {
+          "type": "number"
+        }
+      },
+      "line": 3714
+    },
+    "GripperTeachingPendantParamConfig": {
+      "kind": "command",
+      "parameters": {
+        "teaching_range_per": {
+          "type": "integer",
+          "default": 100
+        },
+        "max_range_config": {
+          "type": "integer",
+          "default": 70
+        },
+        "teaching_friction": {
+          "type": "integer",
+          "default": 1
+        }
+      },
+      "line": 3746
+    },
+    "ReqMasterArmMoveToHome": {
+      "kind": "command",
+      "parameters": {
+        "mode": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2
+          ]
+        }
+      },
+      "line": 3780
+    },
+    "ClearRespSetInstruction": {
+      "kind": "local",
+      "parameters": {},
+      "line": 3824
+    },
+    "GetSDKJointLimitParam": {
+      "kind": "read",
+      "parameters": {
+        "joint_name": {
+          "type": "string",
+          "enum": [
+            "j1",
+            "j2",
+            "j3",
+            "j4",
+            "j5",
+            "j6"
+          ]
+        }
+      },
+      "line": 3842
+    },
+    "GetSDKGripperRangeParam": {
+      "kind": "read",
+      "parameters": {},
+      "line": 3846
+    },
+    "SetSDKJointLimitParam": {
+      "kind": "command",
+      "parameters": {
+        "joint_name": {
+          "type": "string",
+          "enum": [
+            "j1",
+            "j2",
+            "j3",
+            "j4",
+            "j5",
+            "j6"
+          ]
+        },
+        "min_val": {
+          "type": "number"
+        },
+        "max_val": {
+          "type": "number"
+        }
+      },
+      "line": 3849
+    },
+    "SetSDKGripperRangeParam": {
+      "kind": "command",
+      "parameters": {
+        "min_val": {
+          "type": "number"
+        },
+        "max_val": {
+          "type": "number"
+        }
+      },
+      "line": 3855
+    }
+  },
+  "v3": {
+    "GetCurrentInterfaceVersion": {
+      "kind": "read",
+      "parameters": {},
+      "line": 220
+    },
+    "GetArmStatus": {
+      "kind": "read",
+      "parameters": {},
+      "line": 230
+    },
+    "GetArmGripperMsgs_V3": {
+      "kind": "read",
+      "parameters": {},
+      "line": 302
+    },
+    "GetArmGripperCtrl_V3": {
+      "kind": "read",
+      "parameters": {},
+      "line": 340
+    },
+    "GetArmIKJointMsgs": {
+      "kind": "read",
+      "parameters": {},
+      "line": 378
+    },
+    "MotionCtrl_2": {
+      "kind": "command",
+      "parameters": {
+        "ctrl_mode": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            3,
+            4,
+            7
+          ],
+          "default": 1
+        },
+        "move_mode": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            6,
+            5
+          ],
+          "default": 1
+        },
+        "move_spd_rate_ctrl": {
+          "type": "integer",
+          "default": 50
+        },
+        "is_mit_mode": {
+          "type": "integer",
+          "enum": [
+            0,
+            173,
+            255
+          ],
+          "default": 0
+        },
+        "residence_time": {
+          "type": "integer",
+          "default": 0
+        },
+        "installation_pos": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "default": 0
+        }
+      },
+      "line": 574
+    },
+    "GripperCtrl": {
+      "kind": "command",
+      "parameters": {
+        "gripper_angle": {
+          "type": "integer",
+          "default": 0
+        },
+        "gripper_effort": {
+          "type": "integer",
+          "default": 0
+        },
+        "gripper_code": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "default": 0
+        },
+        "set_zero": {
+          "type": "integer",
+          "enum": [
+            0,
+            174
+          ],
+          "default": 0
+        }
+      },
+      "line": 634
+    },
+    "GripperCtrl_V3": {
+      "kind": "command",
+      "parameters": {
+        "gripper_val": {
+          "type": "integer",
+          "default": 0
+        },
+        "gripper_effort": {
+          "type": "integer",
+          "default": 0
+        },
+        "gripper_code": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "default": 0
+        },
+        "set_zero": {
+          "type": "integer",
+          "enum": [
+            0,
+            174
+          ],
+          "default": 0
+        }
+      },
+      "line": 667
+    },
+    "JointMitCtrl": {
+      "kind": "command",
+      "parameters": {
+        "motor_num": {
+          "type": "integer"
+        },
+        "pos_ref": {
+          "type": "number"
+        },
+        "vel_ref": {
+          "type": "number"
+        },
+        "kp": {
+          "type": "number"
+        },
+        "kd": {
+          "type": "number"
+        },
+        "t_ref": {
+          "type": "number"
+        }
+      },
+      "line": 843
+    },
+    "GetSDKGripperAngleLimitParam": {
+      "kind": "read",
+      "parameters": {},
+      "line": 895
+    },
+    "SetSDKGripperAngleLimitParam": {
+      "kind": "command",
+      "parameters": {
+        "min_val": {
+          "type": "number"
+        },
+        "max_val": {
+          "type": "number"
+        }
+      },
+      "line": 898
+    }
+  },
+  "legacy": {
+    "get_connect_status": 549,
+    "PiperInit": 720,
+    "EnableFkCal": 730,
+    "DisableFkCal": 741,
+    "isCalFk": 752,
+    "EnableFilterAbnormalData": 760,
+    "DisableFilterAbnormalData": 771,
+    "isFilterAbnormalData": 782,
+    "GetCanName": 853,
+    "GetCurrentInterfaceVersion": 862,
+    "GetCurrentSDKVersion": 870,
+    "GetCurrentProtocolVersion": 878,
+    "GetCanFps": 886,
+    "GetArmStatus": 896,
+    "GetArmEndPoseMsgs": 965,
+    "GetArmJointMsgs": 988,
+    "GetFK": 1011,
+    "GetArmGripperMsgs": 1040,
+    "GetArmHighSpdInfoMsgs": 1070,
+    "GetMotorStates": 1097,
+    "GetArmLowSpdInfoMsgs": 1117,
+    "GetDriverStates": 1155,
+    "GetArmEnableStatus": 1186,
+    "GetCurrentMotorAngleLimitMaxVel": 1203,
+    "GetCurrentEndVelAndAccParam": 1257,
+    "GetCrashProtectionLevelFeedback": 1301,
+    "GetGripperTeachingPendantParamFeedback": 1345,
+    "GetCurrentMotorMaxAccLimit": 1386,
+    "GetArmJointCtrl": 1409,
+    "GetArmGripperCtrl": 1432,
+    "GetArmCtrlCode151": 1459,
+    "GetArmModeCtrl": 1502,
+    "GetAllMotorMaxAccLimit": 1546,
+    "GetAllMotorAngleLimitMaxSpd": 1572,
+    "GetPiperFirmwareVersion": 1616,
+    "GetRespInstruction": 1642,
+    "isOk": 1665,
+    "MotionCtrl_1": 2420,
+    "EmergencyStop": 2491,
+    "ResetPiper": 2516,
+    "MotionCtrl_2": 2535,
+    "ModeCtrl": 2614,
+    "EndPoseCtrl": 2672,
+    "JointCtrl": 2743,
+    "MoveCAxisUpdateCtrl": 2887,
+    "GripperCtrl": 2922,
+    "MasterSlaveConfig": 2977,
+    "DisableArm": 3034,
+    "EnableArm": 3068,
+    "EnablePiper": 3102,
+    "DisablePiper": 3110,
+    "SearchMotorMaxAngleSpdAccLimit": 3118,
+    "SearchAllMotorMaxAngleSpd": 3161,
+    "SearchAllMotorMaxAccLimit": 3179,
+    "MotorAngleLimitMaxSpdSet": 3197,
+    "MotorMaxSpdSet": 3252,
+    "JointConfig": 3283,
+    "JointMaxAccConfig": 3329,
+    "SetInstructionResponse": 3360,
+    "ArmParamEnquiryAndConfig": 3366,
+    "EndSpdAndAccParamSet": 3447,
+    "CrashProtectionConfig": 3488,
+    "SearchPiperFirmwareVersion": 3545,
+    "JointMitCtrl": 3629,
+    "GripperTeachingPendantParamConfig": 3661,
+    "ReqMasterArmMoveToHome": 3693,
+    "ClearRespSetInstruction": 3737,
+    "GetSDKJointLimitParam": 3755,
+    "GetSDKGripperRangeParam": 3759,
+    "SetSDKJointLimitParam": 3762,
+    "SetSDKGripperRangeParam": 3768
+  }
+}

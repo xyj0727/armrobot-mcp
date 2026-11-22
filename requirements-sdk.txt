@@ -1,0 +1,3 @@
+-r requirements.txt
+piper-sdk @ git+https://github.com/agilexrobotics/piper_sdk.git@b847e5393a7ce6ff8508d713eca7bdd3a42421b4
+python-can-agx-cando @ git+https://github.com/agilexrobotics/python-can-agx-cando.git@fbd76e5c3e6b6d9b30eeb0610c5b595994d8ad94 ; sys_platform == "win32"

@@ -1,0 +1,312 @@
+{
+  "noetic": {
+    "launch_files": {
+      "piper/start_single_piper.launch": {
+        "can_port": "can0",
+        "auto_enable": "true",
+        "gripper_val_mutiple": "1"
+      },
+      "piper/start_single_piper_rviz.launch": {
+        "can_port": "can0",
+        "auto_enable": "true"
+      },
+      "piper_description/display_no_gripper_urdf.launch": {
+        "model": null,
+        "rviz_config": "$(find piper_description)/rviz/piper_no_gripper.rviz"
+      },
+      "piper_description/display_no_gripper_xacro.launch": {
+        "model": null,
+        "rviz_config": "$(find piper_description)/rviz/piper_no_gripper.rviz"
+      },
+      "piper_description/display_urdf.launch": {
+        "model": null,
+        "rviz_config": "$(find piper_description)/rviz/piper_ctrl.rviz"
+      },
+      "piper_description/display_urdf_new.launch": {
+        "model": null,
+        "rviz_config": "$(find piper_description)/rviz/piper_ctrl.rviz"
+      },
+      "piper_description/display_xacro.launch": {
+        "model": null,
+        "rviz_config": "$(find piper_description)/rviz/piper_ctrl.rviz"
+      },
+      "piper_no_gripper_moveit/default_warehouse_db.launch": {
+        "reset": "false",
+        "moveit_warehouse_database_path": "$(find piper_no_gripper_moveit)/default_warehouse_mongo_db"
+      },
+      "piper_no_gripper_moveit/demo.launch": {
+        "pipeline": "ompl",
+        "db": "false",
+        "db_path": "$(find piper_no_gripper_moveit)/default_warehouse_mongo_db",
+        "debug": "false",
+        "load_robot_description": "true",
+        "moveit_controller_manager": "fake",
+        "fake_execution_type": "interpolate",
+        "use_gui": "false",
+        "use_rviz": "true"
+      },
+      "piper_no_gripper_moveit/demo_gazebo.launch": {
+        "pipeline": "ompl",
+        "gazebo_gui": "true",
+        "paused": "false",
+        "world_name": "worlds/empty.world",
+        "world_pose": "-x 0 -y 0 -z 0 -R 0 -P 0 -Y 0"
+      },
+      "piper_no_gripper_moveit/gazebo.launch": {
+        "gazebo_gui": "true",
+        "paused": "false",
+        "world_name": "worlds/empty.world",
+        "world_pose": "-x 0 -y 0 -z 0 -R 0 -P 0 -Y 0",
+        "initial_joint_positions": " -J joint1 0 -J joint2 0 -J joint3 0 -J joint4 0 -J joint5 0 -J joint6 0"
+      },
+      "piper_no_gripper_moveit/joystick_control.launch": {
+        "dev": "/dev/input/js0"
+      },
+      "piper_no_gripper_moveit/move_group.launch": {
+        "debug": "false",
+        "info": "$(arg debug)",
+        "pipeline": "ompl",
+        "allow_trajectory_execution": "true",
+        "moveit_controller_manager": "simple",
+        "fake_execution_type": "interpolate",
+        "max_safe_path_cost": "1",
+        "publish_monitored_planning_scene": "true",
+        "capabilities": "",
+        "disable_capabilities": "",
+        "load_robot_description": "false"
+      },
+      "piper_no_gripper_moveit/moveit_rviz.launch": {
+        "debug": "false",
+        "rviz_config": ""
+      },
+      "piper_no_gripper_moveit/planning_context.launch": {
+        "load_robot_description": "false",
+        "robot_description": "robot_description"
+      },
+      "piper_no_gripper_moveit/ros_controllers.launch": {},
+      "piper_no_gripper_moveit/run_benchmark_ompl.launch": {
+        "cfg": null
+      },
+      "piper_no_gripper_moveit/setup_assistant.launch": {
+        "debug": "false"
+      },
+      "piper_no_gripper_moveit/warehouse.launch": {
+        "moveit_warehouse_database_path": null
+      },
+      "piper_with_gripper_moveit/default_warehouse_db.launch": {
+        "reset": "false",
+        "moveit_warehouse_database_path": "$(find piper_with_gripper_moveit)/default_warehouse_mongo_db"
+      },
+      "piper_with_gripper_moveit/demo.launch": {
+        "pipeline": "ompl",
+        "db": "false",
+        "db_path": "$(find piper_with_gripper_moveit)/default_warehouse_mongo_db",
+        "debug": "false",
+        "load_robot_description": "true",
+        "moveit_controller_manager": "fake",
+        "fake_execution_type": "interpolate",
+        "use_gui": "false",
+        "use_rviz": "true"
+      },
+      "piper_with_gripper_moveit/demo_gazebo.launch": {
+        "pipeline": "ompl",
+        "gazebo_gui": "true",
+        "paused": "false",
+        "world_name": "worlds/empty.world",
+        "world_pose": "-x 0 -y 0 -z 0 -R 0 -P 0 -Y 0"
+      },
+      "piper_with_gripper_moveit/gazebo.launch": {
+        "gazebo_gui": "true",
+        "paused": "false",
+        "world_name": "worlds/empty.world",
+        "world_pose": "-x 0 -y 0 -z 0 -R 0 -P 0 -Y 0",
+        "initial_joint_positions": " -J joint1 0 -J joint2 0 -J joint3 0 -J joint4 -0.009 -J joint5 -0.003 -J joint6 0 -J joint7 0"
+      },
+      "piper_with_gripper_moveit/joystick_control.launch": {
+        "dev": "/dev/input/js0"
+      },
+      "piper_with_gripper_moveit/move_group.launch": {
+        "debug": "false",
+        "info": "$(arg debug)",
+        "pipeline": "ompl",
+        "allow_trajectory_execution": "true",
+        "moveit_controller_manager": "simple",
+        "fake_execution_type": "interpolate",
+        "max_safe_path_cost": "1",
+        "publish_monitored_planning_scene": "true",
+        "capabilities": "",
+        "disable_capabilities": "",
+        "load_robot_description": "false"
+      },
+      "piper_with_gripper_moveit/moveit_rviz.launch": {
+        "debug": "false",
+        "rviz_config": ""
+      },
+      "piper_with_gripper_moveit/planning_context.launch": {
+        "load_robot_description": "false",
+        "robot_description": "robot_description"
+      },
+      "piper_with_gripper_moveit/ros_controllers.launch": {},
+      "piper_with_gripper_moveit/run_benchmark_ompl.launch": {
+        "cfg": null
+      },
+      "piper_with_gripper_moveit/setup_assistant.launch": {
+        "debug": "false"
+      },
+      "piper_with_gripper_moveit/warehouse.launch": {
+        "moveit_warehouse_database_path": null
+      },
+      "piper_gazebo/piper_no_gripper_gazebo.launch": {},
+      "piper_gazebo/piper_no_gripper_gazebo_controller.launch": {},
+      "piper_gazebo/piper_no_gripper_world.launch": {
+        "paused": "false",
+        "use_sim_time": "true",
+        "gui": "true",
+        "headless": "false",
+        "debug": "false"
+      },
+      "piper_gazebo/piper_gazebo.launch": {},
+      "piper_gazebo/piper_gazebo_controller.launch": {},
+      "piper_gazebo/piper_world.launch": {
+        "paused": "false",
+        "use_sim_time": "true",
+        "gui": "true",
+        "headless": "false",
+        "debug": "false"
+      },
+      "piper_mujoco/piper_mujoco.launch": {},
+      "piper_mujoco/piper_no_gripper_mujoco.launch": {}
+    },
+    "custom_interfaces": {
+      "moveit_ctrl/JointMoveitCtrl": [
+        "float64[6] joint_states",
+        "float64 gripper",
+        "float64[7] joint_endpose",
+        "float64 max_velocity",
+        "float64 max_acceleration",
+        "---",
+        "int64 error_code",
+        "bool status"
+      ],
+      "piper_msgs/PiperEulerPose": [
+        "Header header",
+        "float64 x",
+        "float64 y",
+        "float64 z",
+        "float64 roll",
+        "float64 pitch",
+        "float64 yaw"
+      ],
+      "piper_msgs/PiperStatusMsg": [
+        "uint8 ctrl_mode",
+        "uint8 arm_status",
+        "uint8 mode_feedback",
+        "uint8 teach_status",
+        "uint8 motion_status",
+        "uint8 trajectory_num",
+        "int64 err_code",
+        "bool joint_1_angle_limit",
+        "bool joint_2_angle_limit",
+        "bool joint_3_angle_limit",
+        "bool joint_4_angle_limit",
+        "bool joint_5_angle_limit",
+        "bool joint_6_angle_limit",
+        "bool communication_status_joint_1",
+        "bool communication_status_joint_2",
+        "bool communication_status_joint_3",
+        "bool communication_status_joint_4",
+        "bool communication_status_joint_5",
+        "bool communication_status_joint_6"
+      ],
+      "piper_msgs/PosCmd": [
+        "float64 x",
+        "float64 y",
+        "float64 z",
+        "float64 roll",
+        "float64 pitch",
+        "float64 yaw",
+        "float64 gripper",
+        "int32 mode1",
+        "int32 mode2"
+      ],
+      "piper_msgs/Enable": [
+        "bool enable_request",
+        "---",
+        "bool enable_response"
+      ],
+      "piper_msgs/GoZero": [
+        "bool is_mit_mode",
+        "---",
+        "int64 code",
+        "bool status"
+      ],
+      "piper_msgs/Gripper": [
+        "float64 gripper_angle",
+        "float64 gripper_effort",
+        "int64 gripper_code",
+        "int64 set_zero",
+        "---",
+        "int64 code",
+        "bool status"
+      ]
+    }
+  },
+  "foxy": {
+    "launch_files": {
+      "piper/start_single_piper.launch.py": {
+        "can_port": "can0",
+        "auto_enable": "true",
+        "rviz_ctrl_flag": "false",
+        "girpper_exist": "true"
+      },
+      "piper/start_single_piper_rviz.launch.py": {
+        "can_port": "can0",
+        "auto_enable": "true",
+        "rviz_ctrl_flag": "true",
+        "girpper_exist": "true"
+      },
+      "piper_description/display_xacro.launch.py": {
+        "rvizconfig": "(launch-defined)"
+      }
+    },
+    "custom_interfaces": {
+      "piper_msgs/PiperStatusMsg": [
+        "uint8 ctrl_mode",
+        "uint8 arm_status",
+        "uint8 mode_feedback",
+        "uint8 teach_status",
+        "uint8 motion_status",
+        "uint8 trajectory_num",
+        "int64 err_code",
+        "bool joint_1_angle_limit",
+        "bool joint_2_angle_limit",
+        "bool joint_3_angle_limit",
+        "bool joint_4_angle_limit",
+        "bool joint_5_angle_limit",
+        "bool joint_6_angle_limit",
+        "bool communication_status_joint_1",
+        "bool communication_status_joint_2",
+        "bool communication_status_joint_3",
+        "bool communication_status_joint_4",
+        "bool communication_status_joint_5",
+        "bool communication_status_joint_6"
+      ],
+      "piper_msgs/PosCmd": [
+        "float64 x",
+        "float64 y",
+        "float64 z",
+        "float64 roll",
+        "float64 pitch",
+        "float64 yaw",
+        "float64 gripper",
+        "int32 mode1",
+        "int32 mode2"
+      ],
+      "piper_msgs/Enable": [
+        "bool enable_request",
+        "---",
+        "bool enable_response"
+      ]
+    }
+  }
+}
